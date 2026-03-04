@@ -1,0 +1,18 @@
+Reference,Value,Description,Qty,Manufacturer,MPN,Supplier,Notes
+U1,THAT340P14-U,Matched quad transistor array 2xNPN 2xPNP DIP-14,1,THAT Corporation,THAT340P14-U,KA Electronics/SynthCube,PNP pair for expo converter; NPN pair for sine shaper
+U2,LM13700,Dual OTA DIP-16,1,Texas Instruments,LM13700N,Mouser,CA3080 replacement
+U3,TL074,Quad JFET op-amp DIP-14,2,Texas Instruments,TL074CN,Mouser,Attenuverters and general stages
+U4,LF356,JFET input op-amp DIP-8,1,Texas Instruments,LF356N,Mouser,Integrator - low bias current required
+U5,LM319,Dual comparator DIP-14,1,Texas Instruments,LM319N,Mouser,Schmitt trigger
+C_timing,1nF C0G,Timing capacitor C0G/NP0 ONLY,1,Vishay/Kemet,,Mouser,CRITICAL: C0G or NP0 only. NOT X7R or Y5V
+R_tempco,1K +3300ppm,PTC tempco resistor,1,Akaneohm,LT16S 1K,Thonk,Must be thermally bonded to U1 with compound
+R_scale,100K 0.1%,1V/oct input resistor,2,Vishay,MRS25000C1003FCT00,Mouser,0.1% tolerance required for tracking accuracy
+J_power,10-pin IDC,Eurorack power connector,1,,,Thonk,Shrouded with reverse-polarity diode
+J_1voct_A,PJ301M,1V/oct input A,1,Qingpu,PJ301M,Thonk,
+J_1voct_B,PJ301M,1V/oct input B,1,Qingpu,PJ301M,Thonk,
+J_fm,PJ301M,FM input,1,Qingpu,PJ301M,Thonk,
+J_sync,PJ301M,Sync input,1,Qingpu,PJ301M,Thonk,
+J_pwm,PJ301M,PWM CV input,1,Qingpu,PJ301M,Thonk,
+J_tri,PJ301M,Triangle output,1,Qingpu,PJ301M,Thonk,
+J_sine,PJ301M,Sine output,1,Qingpu,PJ301M,Thonk,
+J_pulse,PJ301M,Pulse/square output,1,Qingpu,PJ301M,Thonk,
